@@ -1,0 +1,11 @@
+.git
+.runtime
+Include
+Lib
+Scripts
+__pycache__
+*.pyc
+app.db
+test.db
+.env.docker
+models.zip

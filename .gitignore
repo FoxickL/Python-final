@@ -1,0 +1,15 @@
+# Virtual environments and Python cache
+.runtime/
+Include/
+Lib/
+Scripts/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+pyvenv.cfg
+*.zip
+
+# Local settings and generated data
+app.db
+test.db
+*.log

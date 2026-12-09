@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+email-validator
+slowapi
+strawberry-graphql[fastapi]
+pytest
+httpx2
